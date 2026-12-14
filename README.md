@@ -1,8 +1,11 @@
 # So Many Enchantments Reborn
 
-146 enchantments for Minecraft 1.21.1. Choose the NeoForge JAR or the Fabric JAR with Fabric API. Install the same loader and version on client and server.
+146 enchantment definitions, including Champion Bane when a compatible Champions API is installed. Install the matching file on both client and server.
 
-The port preserves the somanyenchantments namespace. It includes configurable treasure and trading settings, English and Simplified Chinese descriptions, and combat integration with First Aid Reborn on NeoForge.
+- Minecraft 1.20.1 (Java 17) — use somanyenchantments-1.20.1-1.0.0.jar for either Forge or NeoForge. Tested with Forge 47.3.0 and NeoForge 47.1.106, with and without Champions Unofficial 2.1.6.9. Rush requires a compatible mace item on this version.
+- Minecraft 1.21.1 (Java 21) — choose somanyenchantments-1.0.0-neoforge.jar or somanyenchantments-1.0.0-fabric.jar. Fabric requires Fabric API.
+
+The port preserves the somanyenchantments namespace. It includes configurable treasure and trading settings, English and Simplified Chinese descriptions, and combat integration with First Aid Reborn on NeoForge 1.21.1.
 
 ## Authors
 
@@ -10,4 +13,5 @@ The port preserves the somanyenchantments namespace. It includes configurable tr
 
 ## Source and licensing
 
-Extract the source ZIP and follow BUILDING.txt. The port is MIT licensed. The included CFPAOrg translation material retains CC BY-NC-SA 4.0. See LICENSE-NOTICE.txt and translations/NOTICE.txt in the source package.
+Extract the matching source ZIP. For 1.20.1, see README.md and run gradlew.bat build with JDK 17. For 1.21.1, follow BUILDING.txt. The port is MIT licensed. The included CFPAOrg translation material retains CC BY-NC-SA 4.0. See LICENSE-NOTICE.txt and translations/NOTICE.txt in the source package.
+
