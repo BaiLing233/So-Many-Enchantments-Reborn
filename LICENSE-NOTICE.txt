@@ -1,0 +1,9 @@
+So Many Enchantments Reborn
+Original project by ShelterRin and Kitani Rikka
+https://www.curseforge.com/minecraft/mc-mods/so-many-enchantments
+1.21.1 port by BaiLing233
+
+This port is distributed under MIT by permission reported by the maintainer.
+The license of the original project is unchanged. Water Aspect audio is from So Many Enchantments 0.5.5.
+The CFPAOrg Chinese translation material is separately licensed under CC BY-NC-SA 4.0.
+See translations/LICENSE and translations/NOTICE.txt or META-INF/licenses in the built JAR.
