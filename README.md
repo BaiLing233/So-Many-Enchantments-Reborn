@@ -1,9 +1,9 @@
 # So Many Enchantments Reborn
 
-146 enchantment definitions, including Champion Bane when a compatible Champions API is installed. Install the matching file on both client and server.
+Minecraft 1.21.1 includes 147 enchantment definitions. Minecraft 1.20.1 includes 146. Champion Bane requires a compatible Champions API. Install the matching file on both client and server.
 
 - Minecraft 1.20.1 (Java 17) — use somanyenchantments-1.20.1-1.0.0.jar for either Forge or NeoForge. Tested with Forge 47.3.0 and NeoForge 47.1.106, with and without Champions Unofficial 2.1.6.9. Rush requires a compatible mace item on this version.
-- Minecraft 1.21.1 (Java 21) — choose somanyenchantments-1.0.0-neoforge.jar or somanyenchantments-1.0.0-fabric.jar. Fabric requires Fabric API.
+- Minecraft 1.21.1 (Java 21) — choose somanyenchantments-1.0.0-neoforge.jar or somanyenchantments-1.0.0-fabric.jar. Fabric requires Fabric API. This build adds Rune: Frost Purification, a treasure enchantment that converts 25% of melee damage per level into freezing damage, reaching 100% at level IV. It conflicts with other runes.
 
 The port preserves the somanyenchantments namespace. It includes configurable treasure and trading settings, English and Simplified Chinese descriptions, and combat integration with First Aid Reborn on NeoForge 1.21.1.
 
